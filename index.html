@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <title>مركز المحترف لصيانة وبرمجة السيارات | Al-Motahref Center</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="مركز المحترف, فحص سيارات, برمجة عقول, بعقوبة, دهون" name="keywords">
+    <meta content="مركز المحترف - صيانة وتبرمج وتعديل عقول السيارات في بعقوبة" name="description">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Cairo', 'Montserrat', sans-serif; background-color: #f4f3ef; color: #4a4a4a; overflow-x: hidden; }
+        
+        /* كلاس مخصص لعمل مباعدة هندسية آمنة حول الكلمات الإنجليزية لمنع الالتصاق على الموبايل */
+        .eng-text { 
+            font-family: 'Montserrat', sans-serif; 
+            display: inline-block; 
+            margin: 0 6px; 
+            padding: 0 4px; 
+            font-weight: 600; 
+            direction: ltr;
+        }
+        
+        .text-primary { color: #ce1212 !important; } /* أحمر غامق احترافي */
+        .text-muted-eng { color: #8a8a8a; font-size: 0.82rem; font-family: 'Montserrat', sans-serif; display: block; font-weight: 600; margin-top: 2px; }
+        .bg-primary { background-color: #ce1212 !important; }
+        .bg-beige { background-color: #f4f3ef !important; }
+        .bg-grey-dark { background-color: #2b2b2b !important; }
+        .bg-grey-light { background-color: #e8e7e1 !important; }
+        
+        .btn-primary { background-color: #ce1212; border-color: #ce1212; color: #ffffff; font-weight: bold; transition: all 0.3s ease; }
+        .btn-primary:hover { background-color: #a10e0e; border-color: #a10e0e; }
+        
+        /* لوغو المحترف سنتر البرمجي كخلفية واجهة متجاوبة */
+        .hero-logo-section { 
+            background: linear-gradient(135deg, #2b2b2b 0%, #1a1a1a 100%); 
+            padding: 60px 15px; 
+            text-align: center; 
+            border-bottom: 5px solid #ce1212;
+            position: relative;
+            overflow: hidden;
+        }
+        @media (min-width: 992px) {
+            .hero-logo-section { padding: 100px 0; }
+        }
+
+        .hero-logo-box {
+            border: 4px double #f4f3ef;
+            padding: 20px;
+            display: inline-block;
+            background: rgba(43, 43, 43, 0.9);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-radius: 8px;
+            width: 100%;
+            max-width: 550px;
+        }
+        .hero-logo-box h1 { font-size: 2.2rem; font-weight: 800; color: #f4f3ef; margin: 0; letter-spacing: 1px; }
+        .hero-logo-box h2 { font-size: 1.3rem; font-weight: 700; color: #ce1212; margin-top: 10px; font-family: 'Montserrat', sans-serif; }
+        
+        @media (min-width: 768px) {
+            .hero-logo-box { padding: 30px; }
+            .hero-logo-box h1 { font-size: 3.5rem; letter-spacing: 2px; }
+            .hero-logo-box h2 { font-size: 1.8rem; }
+        }
+
+        .nav-bar { background-color: #f4f3ef; border-bottom: 3px solid #e8e7e1; }
+        .navbar-light .navbar-nav .nav-link { color: #2b2b2b; font-weight: 700; text-align: right; padding: 10px 15px; }
+        .navbar-light .navbar-nav .nav-link:hover, .navbar-light .navbar-nav .nav-link.active { color: #ce1212; background-color: rgba(206, 18, 18, 0.04); border-radius: 4px; }
+        
+        @media (min-width: 992px) {
+            .navbar-light .navbar-nav .nav-link { padding: 25px 15px; }
+            .navbar-light .navbar-nav .nav-link:hover, .navbar-light .navbar-nav .nav-link.active { background-color: transparent; }
+        }
+
+        /* تعديل التابات لتناسب التليفون والحاسبة وتظهر بكامل محتواها */
+        .service-tabs .nav-link { color: #2b2b2b; background-color: #e8e7e1; margin-bottom: 8px; font-weight: bold; border-right: 4px solid #4a4a4a; text-align: right; width: 100%; padding: 15px; }
+        .service-tabs .nav-link.active { background-color: #ce1212 !important; color: #fff !important; border-right: 4px solid #2b2b2b; }
+        .service-tabs .nav-link .text-muted-eng { color: #5e5e5e; }
+        .service-tabs .nav-link.active .text-muted-eng { color: #ffcccc; }
+
+        .card-custom { background-color: #ffffff; border: 1px solid #e8e7e1; border-radius: 6px; transition: all 0.3s; height: 100%; }
+        .card-custom:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.08); }
+        
+        .tab-pane p, .card-custom p { line-height: 1.8; text-align: justify; }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid bg-grey-light p-0 shadow-sm d-none d-lg-block">
+        <div class="row gx-0">
+            <div class="col-lg-7 px-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center me-4">
+                    <small class="fa fa-map-marker-alt text-primary me-2"></small>
+                    <small class="fw-bold">بعقوبة / Industrial Section 3 - بعد مجسر الرازي - أول استدارة</small>
+                </div>
+                <div class="h-100 d-inline-flex align-items-center">
+                    <small class="far fa-clock text-primary me-2"></small>
+                    <small class="fw-bold">الاتصال حتى 5:00 م | WhatsApp 24 Hours</small>
+                </div>
+            </div>
+            <div class="col-lg-5 px-5 text-end">
+                <div class="h-100 d-inline-flex align-items-center py-3">
+                    <small class="fa fa-phone-alt text-primary me-2"></small>
+                    <small class="fw-bold">الكول سنتر وخدمة الزبائن: 07717033872</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    <nav class="navbar navbar-expand-lg nav-bar navbar-light sticky-top p-0 px-3 px-lg-0">
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-2 px-lg-5">
+            <h2 class="m-0 text-dark fw-bold fs-4">
+                <span class="text-primary">مركز</span> المحترف
+                <span class="text-muted-eng">AL-MOTAHREF CENTER</span>
+            </h2>
+        </a>
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="#home" class="nav-item nav-link active">الرئيسية <span class="text-muted-eng">Home</span></a>
+                <a href="#about" class="nav-item nav-link">من نحن <span class="text-muted-eng">About</span></a>
+                <a href="#services" class="nav-item nav-link">خدماتنا <span class="text-muted-eng">Services</span></a>
+                <a href="#oils" class="nav-item nav-link">الدهون والمحسنات <span class="text-muted-eng">Oils & Fluids</span></a>
+                <a href="#booking" class="nav-item nav-link">حجز موعد <span class="text-muted-eng">Booking</span></a>
+            </div>
+            <a href="https://wa.me/9647717033872" target="_blank" class="btn btn-primary py-3 py-lg-4 px-3 px-lg-5 d-block text-center shadow-sm">
+                حجوزات الواتساب 24 ساعة <span class="d-block fw-normal" style="font-size:0.75rem; font-family: 'Montserrat';">WhatsApp Booking</span>
+            </a>
+        </div>
+    </nav>
+    <div id="home" class="hero-logo-section">
+        <div class="container shadow-lg py-3">
+            <div class="hero-logo-box my-4 animated zoomIn">
+                <h1>مركز المحترف</h1>
+                <h2>AL-MOTAHREF CENTER</h2>
+                <p class="text-white mt-3 mb-0 fw-bold">الرائد في برمجة وصيانة تكنولوجيا السيارات</p>
+            </div>
+            <div class="mt-4 animated fadeInUp">
+                <h3 class="text-white fs-5 px-2 fw-bold">فحص وتصليح السيارات العادية والهجينة والكهربائية بأحدث الأجهزة الذكية</h3>
+                <h5 class="text-muted-eng text-white-50 px-2">Advanced Diagnostic, Programming & Maintenance Solutions</h5>
+                <a href="#booking" class="btn btn-primary py-3 px-4 px-md-5 mt-3 w-100 w-sm-auto shadow">احجز موعد فحص لسيارتك الحجوزات <span class="d-block fw-normal" style="font-size:0.8rem;">Book an Appointment</span></a>
+            </div>
+        </div>
+    </div>
+    <div id="about" class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                    <h6 class="text-primary text-uppercase fw-bold">// لراحتكم وخدمتكم // <span class="eng-text">For Your Comfort</span></h6>
+                    <h1 class="mb-4 fs-3 fw-bold">مركز المحترف وجهتكم الأولى <span class="text-muted-eng fs-6">Al-Motahref Center Your First Choice</span></h1>
+                    <p class="mb-4 text-dark fw-bold">نحن لا نقوم بالصيانة التقليدية فقط، بل نوفر بيئة تكنولوجية متكاملة تضمن راحة العميل ودقة متناهية في الفحص الإلكتروني والميكانيكي لمركبتكم.</p>
+                    
+                    <div class="p-4 bg-white border-start border-5 border-primary rounded shadow-sm mb-3">
+                        <h5 class="fw-bold fs-6"><i class="fa fa-couch text-primary me-2"></i> قاعة استراحة مكيفة ومجهة بالكامل <span class="text-muted-eng">Fully Air-Conditioned Waiting Lounge</span></h5>
+                        <p class="m-0 small text-secondary">يتوفر لدينا قاعة استراحة مكيفة ومجهزة بالكامل للزبائن لضمان راحتكم وسرعة إنجاز العمل لسياراتكم الفاخرة.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="p-4 bg-grey-light border-start border-5 border-dark rounded shadow-sm h-100 d-flex flex-column justify-content-center">
+                        <h4 class="mb-3 text-dark fs-6 fw-bold"><i class="fa fa-map-pin text-primary me-2"></i> الموقع والعنوان بالتفصيل <span class="eng-text">Our Location & Address</span></h4>
+                        <p class="fs-6 fw-bold text-dark m-0">📍 بعقوبة / الصناعة الثالثة - بعد مجسر الرازي - أول استدارة تلوف منها (مركز المحترف).</p>
+                        <hr class="border-dark my-2">
+                        <h5 class="text-dark fs-6 fw-bold"><i class="fa fa-headset text-primary me-2"></i> خدمة الزبائن والكول سنتر <span class="eng-text">Call Center Info</span></h5>
+                        <p class="m-0 fw-bold text-danger">📞 رقم الهاتف المباشر: 07717033872</p>
+                        <small class="text-dark fw-bold d-block mt-2">تنويه: استقبال المكالمات متوفر حتى الساعة 5:00 مساءً، بينما الواتساب <span class="eng-text">WhatsApp</span> مفتوح لاستقبال رسائلكم وحجوزاتكم على مدار 24 ساعة دون توقف.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="services" class="container-xxl py-4">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="text-primary text-uppercase fw-bold">// خدمات المركز التخصصية // <span class="eng-text">Our Specialized Services</span></h6>
+                <h1 class="mb-4 mb-md-5 fs-4 fw-bold">فحص وبرمجة ومعايرة النظم الذكية <span class="text-muted-eng fs-6">Advanced Diagnostics & ECU Programming</span></h1>
+            </div>
+            <div class="row g-4 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="col-lg-4">
+                    <div class="nav w-100 nav-pills service-tabs" id="v-pills-tab" role="tablist">
+                        <button class="nav-link w-100 active" data-bs-toggle="pill" data-bs-target="#tab-pane-1" type="button" role="tab">
+                            <div class="text-end w-100">
+                                <h5 class="m-0 text-dark fw-bold"><i class="fa fa-car-battery text-primary me-2"></i> الفحص والأنظمة الحديثة</h5>
+                                <span class="text-muted-eng">Diagnostics & EV Systems</span>
+                            </div>
+                        </button>
+                        <button class="nav-link w-100" data-bs-toggle="pill" data-bs-target="#tab-pane-2" type="button" role="tab">
+                            <div class="text-end w-100">
+                                <h5 class="m-0 text-dark fw-bold"><i class="fa fa-laptop-code text-primary me-2"></i> برمجة وتعديل العقول</h5>
+                                <span class="text-muted-eng">ECU Tuning & Programming</span>
+                            </div>
+                        </button>
+                        <button class="nav-link w-100" data-bs-toggle="pill" data-bs-target="#tab-pane-3" type="button" role="tab">
+                            <div class="text-end w-100">
+                                <h5 class="m-0 text-dark fw-bold"><i class="fa fa-tools text-primary me-2"></i> المحرك والصدر والهزة</h5>
+                                <span class="text-muted-eng">Engine & Suspension Testing</span>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="tab-content w-100" id="v-pills-tabContent">
+                        <div class="tab-pane fade show active" id="tab-pane-1" role="tabpanel">
+                            <div class="p-4 bg-white rounded shadow-sm border">
+                                <h3 class="mb-3 fs-5 fw-bold text-dark">فحص المنظومات والسيارات الكهربائية والهجينة <span class="text-muted-eng fs-6">Electric & Hybrid Vehicle Systems Scan</span></h3>
+                                <p class="mb-3 text-secondary">نعتمد في مركز المحترف على حزم برمجية متطورة للغاية وأحدث أجهزة التشخيص الرقمية اللوحية لتغطية وقراءة أعطال كافة المركبات الحديثة بدقة برمجية متناهية وسرعة قياسية.</p>
+                                <div class="row g-2">
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> فحص المنظومات وقراءة البيانات الحية <span class="eng-text">Live Data</span> لسيارات الهايبرد <span class="eng-text">Hybrid</span> والسيارات الكهربائية الكاملة.</div>
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> تفعيل ومعايرة رادارات السيارات، الكاميرات الذكية، والحساسات المحيطية بدقة متناهية.</div>
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> فحص، تشخيص، وتتبع أعطال المنظومات الكهربائية المعقدة للضفائر وشبكات الاتصال <span class="eng-text">CAN-Bus</span> بالكامل.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="tab-pane-2" role="tabpanel">
+                            <div class="p-4 bg-white rounded shadow-sm border">
+                                <h3 class="mb-3 fs-5 fw-bold text-dark">برمجة عقول السيارات وتعديل الخصائص المصنعية <span class="text-muted-eng fs-6">ECU Programming & Calibration</span></h3>
+                                <p class="mb-3 text-secondary">قسم هندسي تخصصي لمعالجة وتعديل السوفتوير وعيوب المصنع المعلقة للسيارات الغربية والأمريكية والآسيوية بكفاءة برمجية تامة ومطابقة للمواصفات:</p>
+                                <div class="row g-2">
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> برمجة عقول السيارات الأمريكية وتعديل الخصائص البرمجية مثل: <span class="eng-text">(Ford, Chrysler, Dodge, Jeep, Chevrolet)</span>.</div>
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> حلول السوفتوير وتصفير ومطابقة العقول الجديدة والمستعملة لسيارات <span class="eng-text">Toyota, Nissan, Kia, Hyundai</span>.</div>
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> صيانة وتعديل أنظمة ناقل الحركة الذكي <span class="eng-text">Gearbox Control Module</span> لحل مشاكل النمرة والعزم.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="tab-pane-3" role="tabpanel">
+                            <div class="p-4 bg-white rounded shadow-sm border">
+                                <h3 class="mb-3 fs-5 fw-bold text-dark">ميكانيك المحرك والتعليق والميزانية الليزرية <span class="text-muted-eng fs-6">Engine Diagnosis & Suspension Balance</span></h3>
+                                <p class="mb-3 text-secondary">فحص ميكانيكي ديناميكي متطور للأجزاء السفلية للمركبة لضمان توازن السيارة الكامل وثباتها على الطرقات السريعة:</p>
+                                <div class="row g-2">
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> صيانة وتشخيص أعطال المحركات الميكانيكية المعقدة وتفتفة الوقود تحت إشراف طاقم فني خبير.</div>
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> كشف أعطال منظومة التعليق والتوجيه (الصدر) بدقة ليزرية بواسطة جهاز الهزة الرقمي الحديث بالمركز.</div>
+                                    <div class="col-sm-12 fw-bold small"><i class="fa fa-check text-primary me-2"></i> عمل ميزانية إلكترونية ليزرية دقيقة بأحدث التقنيات لضبط زوايا الإطارات ومنع حدوث الانحرافات.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="oils" class="container-fluid bg-grey-light my-5 py-5 text-dark">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="text-primary text-uppercase fw-bold">// قسم الدهون ومحسنات الوقود والفلاتر // <span class="eng-text">Oils, Additives & Filters</span></h6>
+                <h1 class="mb-5 fs-4 fw-bold">الزيوت العالمية الفائقة والمحسنات الأصلية <span class="text-muted-eng fs-6">Premium World Oils & Octane Boosters</span></h1>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.1s">
+                    <div class="card-custom p-4 border-top border-5 border-primary">
+                        <h4 class="text-dark mb-1 fs-6 fw-bold"><i class="fa fa-oil-can text-primary me-2"></i> الدهون الفائقة وسوائل التبريد</h4>
+                        <span class="text-muted-eng mb-3">Premium Oils & Coolants</span>
+                        <p class="small fw-bold">نوفر لكم أفخم أنواع الدهون العالمية المعتمدة مصنعياً بجميع درجات اللزوجة الكاملة <span class="eng-text">(من 0W-20 إلى 15W-40):</span></p>
+                        <ul class="list-unstyled ps-0 small">
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> <strong>الدهون الأمريكية الفاخرة:</strong> <span class="eng-text">Morgas • Amalie</span> الأصلية.</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> <strong>باقي الدهون العالمية:</strong> ماركة <span class="eng-text">Valvoline</span> وغيرها من سوائل التشحيم المعتمدة.</li>
+                            <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> <strong>تبديل دهان الكير الذكي:</strong> لجميع الماركات بأحدث الأجهزة لحماية التروس مثل <span class="eng-text">Valvoline</span> و <span class="eng-text">Vladimir</span>.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.3s">
+                    <div class="card-custom p-4 border-top border-5 border-dark">
+                        <h4 class="text-dark mb-1 fs-6 fw-bold"><i class="fa fa-flask text-primary me-2"></i> محسنات الأوكتان وحماية الراديتر</h4>
+                        <span class="text-muted-eng mb-3">Octane Boosters & Radiator Protection</span>
+                        <p class="fw-bold text-primary small">🧪 قسم محسنات الأوكتان الفاخرة:</p>
+                        <p class="mb-3 small text-secondary"><strong>محسن الفاروميو <span class="eng-text">(Al-Faromeo):</span></strong> الحل السحري لرفع نسبة أوكتان الوقود من 8 إلى 10 درجات كاملة، ليقضي تماماً على ظاهرة "الادفانز" ويحمي مكابس المحرك ويزيد العزم.</p>
+                        <hr class="my-2">
+                        <p class="fw-bold text-dark small">💧 منظومة التبريد وحماية الراديتر:</p>
+                        <p class="m-0 small text-secondary"><strong>ماء الراديتر الأمريكي الأصلي <span class="eng-text">(Morgas):</span></strong> متوفر باللونين الأحمر والأخضر بتركيبة متطورة لحماية المنظومة من الصدأ والتكلس وتحمل حرارة الصيف المرتفعة.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeIn" data-wow-delay="0.5s">
+                    <div class="card-custom p-4 border-top border-5 border-primary">
+                        <h4 class="text-dark mb-1 fs-6 fw-bold"><i class="fa fa-filter text-primary me-2"></i> قسم الفلاتر والكماليات المتميزة</h4>
+                        <span class="text-muted-eng mb-3">Filters & Car Accessories</span>
+                        <p class="small fw-bold">⚙️ نوفر فلاتر أصلية عالية الجودة ومطابقة للكتالوجات لضمان تنقية تامة وتدفق ممتاز:</p>
+                        <ul class="list-unstyled mb-3 small">
+                            <li class="mb-1"><i class="fa fa-angle-left text-primary me-2"></i> فلتر الدهن الرئيسي للمحرك <span class="eng-text">(Oil Filter)</span>.</li>
+                            <li class="mb-1"><i class="fa fa-angle-left text-primary me-2"></i> فلتر الهواء ومجرى التنفس - الشوته <span class="eng-text">(Air Filter)</span>.</li>
+                            <li class="mb-1"><i class="fa fa-angle-left text-primary me-2"></i> فلتر منظومة التبريد والتكييف الداخلية <span class="eng-text">(AC Filter)</span>.</li>
+                        </ul>
+                        <hr class="my-2">
+                        <p class="m-0 small fw-bold text-secondary"><i class="fa fa-magic text-primary me-2"></i> يتوفر أيضاً: سائل غسيل زجاج المساحات الأصلي لمنع الخدوش، وتشكيلة فخمة من معطرات السيارة الفواحة.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="booking" class="container-fluid bg-beige booking my-4 my-md-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container border border-3 border-dark rounded bg-white p-3 p-md-0 shadow">
+            <div class="row gx-5">
+                <div class="col-lg-6 py-4 py-md-5 text-dark">
+                    <div class="py-2 py-md-5">
+                        <h1 class="mb-2 fs-3 fw-bold">احجز موعد صيانة إلكتروني فوراً</h1>
+                        <h5 class="text-muted-eng mb-4">Book Your Online Appointment Instantly</h5>
+                        <p class="mb-4 fw-bold small text-secondary">لتوفير وقتكم ومنع الازدحام في السنتر، املأ هذه الاستمارة السريعة وسوف يقوم الكود بتنظيم رسالة الحجز الكاملة وإرسالها مباشرة لقسم الحجوزات عبر تطبيق الواتساب.</p>
+                        <div class="d-flex align-items-center bg-grey-light text-dark p-3 rounded shadow-sm">
+                            <i class="fa fa-phone-alt text-primary fa-2x me-3"></i>
+                            <div>
+                                <h5 class="m-0 fw-bold fs-6">رقم الكول سنتر المباشر</h5>
+                                <small class="fw-bold text-danger">07717033872 (متاح حتى الساعة 5:00 مساءً)</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 py-4 py-md-5">
+                    <div class="bg-grey-dark d-flex flex-column justify-content-center p-4 p-md-5 rounded wow zoomIn" data-wow-delay="0.4s">
+                        <h2 class="text-white mb-1 text-center fs-4 fw-bold">استمارة الحجز الفوري</h2>
+                        <span class="text-muted-eng text-center text-white-50 mb-4">Appointment Form</span>
+                        <form id="whatsappForm">
+                            <div class="row g-3">
+                                <div class="col-12 col-sm-6">
+                                    <input type="text" id="clientName" class="form-control border-0 bg-beige" placeholder="اسمك الكريم" style="height: 50px;" required>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <input type="text" id="carModel" class="form-control border-0 bg-beige" placeholder="نوع وموديل السيارة" style="height: 50px;" required>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <select id="serviceType" class="form-select border-0 bg-beige" style="height: 50px;" required>
+                                        <option value="" selected disabled>اختر الخدمة المطلوبة</option>
+                                        <option value="فحص سيارات عادية وهجينة وكهرباء">فحص سيارات عادية وهجينة وكهرباء</option>
+                                        <option value="برمجة عقول وتعديل أنظمة">برمجة عقول وتعديل أنظمة</option>
+                                        <option value="تبديل دهون وفلاتر ومحسنات">تبديل دهون وفلاتر ومحسنات</option>
+                                        <option value="صيانة صدر وميزانية وجهاز هزة">صيانة صدر وميزانية وجهاز هزة</option>
+                                    </select>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <input type="text" id="bookingDate" class="form-control border-0 bg-beige" placeholder="التاريخ والوقت المفضل" style="height: 50px;" required>
+                                </div>
+                                <div class="col-12">
+                                    <textarea id="clientNotes" class="form-control border-0 bg-beige" placeholder="اكتب تفاصيل إضافية عن عطل السيارة أو القطع التي تريد تبديلها..." rows="3"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary w-100 py-3 shadow-sm fw-bold" type="submit">تأكيد الحجز والإرسال عبر WhatsApp <i class="fab fa-whatsapp ms-2"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-grey-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-4">
+            <div class="row g-4 text-start text-md-right" style="direction: rtl;">
+                <div class="col-md-6">
+                    <h4 class="text-light mb-1 fs-5 fw-bold">📍 عنوان وموقع المركز</h4>
+                    <span class="text-muted-eng text-white-50 mb-3">Our Location Address</span>
+                    <p class="mb-2 fw-bold small"><i class="fa fa-map-marker-alt text-primary me-2"></i>بعقوبة / الصناعة الثالثة - بعد مجسر الرازي - أول استدارة (مركز المحترف).</p>
+                    <p class="mb-2 fw-bold small"><i class="fa fa-phone-alt text-primary me-2"></i>الهاتف: 07717033872 (المكالمات متوفرة حتى 5:00 مساءً)</p>
+                    <p class="mb-2 fw-bold small"><i class="fab fa-whatsapp text-success me-2"></i>الواتساب: متاح لاستقبل حجوزاتكم 24 ساعة دون توقف.</p>
+                </div>
+                <div class="col-md-6">
+                    <h4 class="text-light mb-1 fs-5 fw-bold">⏰ أوقات الدوام وخدمة الزبائن</h4>
+                    <span class="text-muted-eng text-white-50 mb-3">Working & Customer Service Hours</span>
+                    <p class="mb-2 small text-white-50">يتم استقبال وضبط المكالمات الهاتفية المباشرة حتى الساعة 5:00 عصر كل يوم.</p>
+                    <p class="mb-2 small text-white-50">تستمر خدمة استقبال رسائل الحجوزات التلقائية واليدوية عبر سيرفر الواتساب الخاص بالمركز على مدار الـ 24 ساعة كاملة لتلبية وتنظيم مواعيدكم وتوفير وقتكم.</p>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright text-center py-3 border-top border-secondary">
+                <p class="m-0 small text-white-50">&copy; ٢٠٢٦ جميع الحقوق محفوظة لـ <a class="text-primary fw-bold text-decoration-none" href="#">مركز المحترف | Al-Motahref Center</a>.</p>
+            </div>
+        </div>
+    </div>
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top shadow"><i class="bi bi-arrow-up"></i></a>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script>
+        document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            var name = document.getElementById('clientName').value;
+            var car = document.getElementById('carModel').value;
+            var service = document.getElementById('serviceType').value;
+            var date = document.getElementById('bookingDate').value;
+            var notes = document.getElementById('clientNotes').value;
+            
+            var message = `مرحباً مركز المحترف، أود حجز موعد صيانة لسيارتي:%0A%0A` +
+                          `• *الاسم الكريّم:* ${name}%0A` +
+                          `• *نوع السيارة وموديلها:* ${car}%0A` +
+                          `• *نوع الخدمة المطلوبة:* ${service}%0A` +
+                          `• *التاريخ والوقت المفضل:* ${date}%0A` +
+                          `• *ملاحظات إضافية عن العطل:* ${notes}`;
+            
+            var whatsappUrl = `https://wa.me/9647717033872?text=${message}`;
+            window.open(whatsappUrl, '_blank');
+        });
+    </script>
+</body>
+
+</html>
